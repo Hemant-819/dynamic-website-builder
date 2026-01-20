@@ -1,0 +1,112 @@
+@font-face {
+  font-family: yt;
+  src: url(./KFOmCnqEu92Fr1Mu4mxPKTU1Kg.ttf);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  color: white;
+}
+
+
+.card{
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  
+}
+
+
+
+.text{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  
+}
+
+.container{
+  width: 1000px;
+  margin: 10px  auto;
+  
+}
+
+.title{
+  font-family: yt;
+  font-weight: bold;
+  font-size: 21px;
+  color: #f1f1f1;
+  margin-top: 3px;
+}
+
+.info{
+  font-family: yt;
+  font-size: 13px;
+  font-weight: 100;
+  color: #aaa;
+
+}
+
+.thumb{
+  width: 300px;
+  border-radius: 12px;
+}
+
+.thumb-wrap{
+  position: relative;
+
+}
+
+.duration{
+  position: absolute;
+  bottom: 8px;
+  right: 5px;
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 6px;
+  padding: 4px;
+  font-family: yt;
+  font-size: 14px;
+}
+
+.button{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.button{
+  perspective: 600px;
+}
+
+.btn{
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+  padding: 8px;
+  border-radius: 15px;
+  outline: none;
+  font-family: yt;
+  font-size: x-medium;
+  font-weight: 550;
+  cursor: pointer;
+  transform: scale(1);
+  
+  transition: transform 0.2s ease-in-out, background-color 0.3s ease-in-out, color 0.3s ease-in-out
+}
+
+.btn:hover{
+  transform: scale(1.3);
+  background-color: white;
+  color: black;
+}
+
+
+
+
+
+
+
+
+
+
